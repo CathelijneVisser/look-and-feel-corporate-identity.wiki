@@ -2,13 +2,13 @@
 Ik heb gekeken naar de user-story, ik heb opgeschreven wat ermee bedoelt wordt en hoe ik dat voor elkaar ga krijgen. 
 
 ## Ontwerpen: 
-Ik heb in mijn ontwerp alles aangepast op de huisstijl. En ik heb bij het nieuwe stuk voor de kaarten de stijl van het overzicht aangehouden.
+Ik heb in mijn ontwerp alles aangepast op de huisstijl, ik heb een groot stuk opnieuw geschetst omdat ik niet tevreden was met hoe het eruit zag. Ik heb de nieuwe schetst ook gebruikt voor het nieuwe stuk met de kaarten.
 
 ## Bouwen:
-Ik heb alles dat een verkeerde huisstijl had aangepast, en ik heb het stuk met de kaarten erbij gebouwt.
+Ik heb mijn site aangepast op de living styleguide die we gemaakt hebben, en heb de css opgeschoont. Ik heb de css op de volgorde van mijn html bestand gezet, en ik heb wat meer variable gemaakt. Ik heb het stuk wat ik opnieuw heb ontworpen, aangepast naar het nieuwe ontwerp. Ook heb ik een nieuw stuk met kaarten gecodeert.
 
 ## Intergeren:
-
+Ik heb de code van vorig leertaak in deze leertaak gezet en ben daarop doorgegeaan, en mijn code staat live via github.
 
 ## Testen:
 
