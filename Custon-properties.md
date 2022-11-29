@@ -1,1 +1,5 @@
-Ik heb mijn css aangepast zodat het dezelfde volgorde aanhoud als mijn html, Alleen de media queery staat onderaan en daar ga ik dan opnieuw de volgorde af van mijn html bestand. Ik gebruikte voor mijn kleuren al variabelen, en ik ben nu ook variable aan het gebruiken voor spacing, padding en border. 
+Ik heb mijn css aangepast zodat het dezelfde volgorde aanhoud als mijn html, alleen de media queery stond onderaan en daar ging ik dan opnieuw de volgorde af van mijn html bestand. Hierdoor moest ik elke keer helemaal naar de onderkant van mijn bestand en weer terug scrollen om iets in de media queery aan te passen dit is ondhandig en onoverzichtelijk. Dus ik heb mijn media queery in meerder stukken gezet zodat nu de stukken onder het stuk gaat waar de media queery over gaat. De algemene dingen staan nog steeds onderaan in de media queery.
+
+Ik heb cometaar neergezet als ik met een nieuw stuk begin, en daar omheen wat ruimte gehouden zodat het makelijk terug te vinden is.  
+
+Ik gebruikte voor mijn kleuren al variabelen, en ik ben nu ook variable aan het gebruiken voor spacing, padding en border. 
