@@ -1,0 +1,1 @@
+Ik heb mijn css aangepast zodat het dezelfde volgorde aanhoud als mijn html, Alleen de media queery staat onderaan en daar ga ik dan opnieuw de volgorde af van mijn html bestand. Ik gebruikte voor mijn kleuren al variabelen, en ik ben nu ook variable aan het gebruiken voor spacing, padding en border. 
