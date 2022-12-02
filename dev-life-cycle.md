@@ -11,4 +11,4 @@ Ik heb mijn site aangepast op de living styleguide die we gemaakt hebben, en heb
 Ik heb de code van vorig leertaak in deze leertaak gezet en ben daarop doorgegeaan, en mijn code staat live via github.
 
 ## Testen:
-
+Ik heb de lighthouse test uitgevoert op mijn site. Die was weer erg slecht geworden omdat ik mijn site niet had bijgehouden met het bouwen, dus ik ben alle issues langs gegaan en heb die weer opgelost.
