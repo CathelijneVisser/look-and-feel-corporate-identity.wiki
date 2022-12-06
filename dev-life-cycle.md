@@ -1,5 +1,5 @@
 ## Analyseren:
-Ik heb gekeken naar de user-story, ik heb opgeschreven wat ermee bedoelt wordt en hoe ik dat voor elkaar ga krijgen. 
+Ik heb 2 user-stories gekozen, en die heb ik beide uitgewerkt en gekeken naar wat er mee bedoelt wordt. Ik heb gekeken naar wat er gevraagd is naar wat dat inhoud en wat het niet inhoud. En ik heb gekeken naar hoe ik dat voor elkaar ga krijgen.
 
 ## Ontwerpen: 
 Ik heb in mijn ontwerp alles aangepast op de huisstijl, ik heb een groot stuk opnieuw geschetst omdat ik niet tevreden was met hoe het eruit zag. Ik heb de nieuwe schetst ook gebruikt voor het nieuwe stuk met de kaarten.
